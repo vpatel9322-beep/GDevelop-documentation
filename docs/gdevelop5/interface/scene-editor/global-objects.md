@@ -1,6 +1,7 @@
----
+---vs2
+vs
 title: Global Objects
----
+---actinon
 # Global Objects
 
 Global objects are [objects](/gdevelop5/objects) which are globally accessible; that is, they are usable by all [Scenes](/gdevelop5/interface/scene-editor).
